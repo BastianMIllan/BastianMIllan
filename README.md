@@ -25,7 +25,7 @@
 <!-- ───────────────────────── UNICORE ───────────────────────── -->
 
 <p>
-  <a href="https://etherscan.io/token/0xd4e43c86334940a246daae8908c9b3cfb97c6817"><img src="./assets/card-unicore.svg" width="100%" alt="UNICORE ($UCORE) on Ethereum. All-time-high market cap $2.0M." /></a>
+  <a href="https://gmgn.ai/eth/token/0xd4e43c86334940a246daae8908c9b3cfb97c6817"><img src="./assets/card-unicore.svg" width="100%" alt="UNICORE ($UCORE) on Ethereum. All-time-high market cap $2.0M." /></a>
 </p>
 
 <p>
@@ -36,10 +36,8 @@
 </p>
 
 <p>
-  <a href="https://etherscan.io/token/0xd4e43c86334940a246daae8908c9b3cfb97c6817"><img src="./assets/btn-unicore-etherscan.svg" height="40" alt="Etherscan" /></a>
+  <a href="https://gmgn.ai/eth/token/0xd4e43c86334940a246daae8908c9b3cfb97c6817"><img src="./assets/btn-unicore-chart.svg" height="40" alt="Chart on GMGN" /></a>
   <a href="https://x.com/unicorev4"><img src="./assets/btn-x.svg" height="40" alt="X" /></a>
-  <a href="https://t.me/unicorev4"><img src="./assets/btn-telegram.svg" height="40" alt="Telegram" /></a>
-  <a href="https://opensea.io/collection/unicorev4"><img src="./assets/btn-opensea.svg" height="40" alt="OpenSea" /></a>
   <a href="https://github.com/BastianMIllan/UCORE"><img src="./assets/btn-source.svg" height="40" alt="Source" /></a>
 </p>
 
@@ -51,7 +49,7 @@
 <!-- ───────────────────────── FLETCHER ───────────────────────── -->
 
 <p>
-  <a href="https://dexscreener.com/robinhood/0x3859304db902e3cc529e4418fe200a22b8de027b"><img src="./assets/card-fletcher.svg" width="100%" alt="Fletcher ($FLETCHER) on Robinhood Chain. All-time-high market cap $805K." /></a>
+  <a href="https://gmgn.ai/robinhood/token/0x5f18b02B8320Ef1C5B7d7a5A8BAd482a767f4716"><img src="./assets/card-fletcher.svg" width="100%" alt="Fletcher ($FLETCHER) on Robinhood Chain. All-time-high market cap $805K." /></a>
 </p>
 
 <p>
@@ -61,9 +59,7 @@
 </p>
 
 <p>
-  <a href="https://dexscreener.com/robinhood/0x3859304db902e3cc529e4418fe200a22b8de027b"><img src="./assets/btn-fletcher-chart.svg" height="40" alt="Chart" /></a>
-  <a href="https://fletcher.market"><img src="./assets/btn-website.svg" height="40" alt="Website" /></a>
-  <a href="https://fletcher.market/docs"><img src="./assets/btn-docs.svg" height="40" alt="Docs" /></a>
+  <a href="https://gmgn.ai/robinhood/token/0x5f18b02B8320Ef1C5B7d7a5A8BAd482a767f4716"><img src="./assets/btn-fletcher-chart.svg" height="40" alt="Chart on GMGN" /></a>
   <a href="https://x.com/Fletcher_cards"><img src="./assets/btn-x.svg" height="40" alt="X" /></a>
   <a href="https://github.com/BastianMIllan/Fletcher"><img src="./assets/btn-source.svg" height="40" alt="Source" /></a>
 </p>
@@ -76,7 +72,7 @@
 <!-- ───────────────────────── ZIRON ───────────────────────── -->
 
 <p>
-  <a href="https://www.geckoterminal.com/solana/pools/ErNM1j2qVcNXtxrKAHZm4jX5RwBu4v9gZsqvXd72wMJx"><img src="./assets/card-ziron.svg" width="100%" alt="ZIRON ($ZIRON) on Solana. All-time-high market cap $700K." /></a>
+  <a href="https://gmgn.ai/sol/token/B8WvjPmz1wJ9xPRKEkyWHFzPZoaqkKWCytgtFjhTpump"><img src="./assets/card-ziron.svg" width="100%" alt="ZIRON ($ZIRON) on Solana. All-time-high market cap $700K." /></a>
 </p>
 
 <p>
@@ -87,9 +83,8 @@
 </p>
 
 <p>
-  <a href="https://www.geckoterminal.com/solana/pools/ErNM1j2qVcNXtxrKAHZm4jX5RwBu4v9gZsqvXd72wMJx"><img src="./assets/btn-ziron-chart.svg" height="40" alt="Chart" /></a>
-  <a href="https://pump.fun/coin/B8WvjPmz1wJ9xPRKEkyWHFzPZoaqkKWCytgtFjhTpump"><img src="./assets/btn-pumpfun.svg" height="40" alt="pump.fun" /></a>
-  <a href="https://solscan.io/token/B8WvjPmz1wJ9xPRKEkyWHFzPZoaqkKWCytgtFjhTpump"><img src="./assets/btn-solscan.svg" height="40" alt="Solscan" /></a>
+  <a href="https://gmgn.ai/sol/token/B8WvjPmz1wJ9xPRKEkyWHFzPZoaqkKWCytgtFjhTpump"><img src="./assets/btn-ziron-chart.svg" height="40" alt="Chart on GMGN" /></a>
+  <a href="https://x.com/ziron_cash"><img src="./assets/btn-x.svg" height="40" alt="X" /></a>
   <a href="https://github.com/BastianMIllan/ZIRON"><img src="./assets/btn-source.svg" height="40" alt="Source" /></a>
 </p>
 
