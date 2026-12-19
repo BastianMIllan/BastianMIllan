@@ -1,5 +1,5 @@
 <p>
-  <a href="https://x.com/Kvothe_Web3"><img src="./assets/hero.svg" width="100%" alt="Bastian Milan. Full-stack onchain engineer, building onchain since 2022. New app: GitBag, live GitHub dev-fee claims on pump.fun, on Solana. $22.1M+ combined all-time-high market cap across DecentraMind, MindVerse, UNICORE, ARGUS, Fletcher, ZIRON and LUSCA." /></a>
+  <a href="https://x.com/Kvothe_Web3"><img src="./assets/hero.svg" width="100%" alt="Bastian Milan. Full-stack onchain engineer, building onchain since 2022. New: rattlesnake, a Solana sBPF virtual machine whose interpreter is proved correct, and GitBag, live GitHub dev-fee claims on pump.fun. $22.1M+ combined all-time-high market cap across DecentraMind, MindVerse, UNICORE, ARGUS, Fletcher, ZIRON and LUSCA." /></a>
 </p>
 
 <p><a href="https://github.com/BastianMIllan/Gitbag"><img src="./assets/link-gitbag.svg" width="33.33%" alt="GitBag: live GitHub dev-fee claims on pump.fun, on Solana. Source on GitHub." /></a><a href="https://github.com/BastianMIllan/UCORE"><img src="./assets/link-unicore.svg" width="33.33%" alt="UNICORE: $2.0M all-time high on Ethereum. Source on GitHub." /></a><a href="https://github.com/BastianMIllan/ZIRON"><img src="./assets/link-ziron.svg" width="33.33%" alt="ZIRON: $700K all-time high on Solana. Source on GitHub." /></a></p>
